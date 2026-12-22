@@ -1,0 +1,13 @@
+build/
+__pycache__/
+.DS_Store
+*.iso
+*.gcm
+*.rvz
+*.zip
+vendor/emsdk/
+_t/
+timelapse.mp4
+_deploy/
+
+node_modules/
